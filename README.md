@@ -48,7 +48,7 @@ car-animation-css-js/
 
 1. Clone the repository
 ```bash
-   git clone https://github.com/khushisingh916228-droid/car-animation-css-js.git
+   https://github.com/khushisingh916228-droid/car-animation-css-js.git
 ```
 2. Open `index.html` in your browser
 3. Click anywhere on the page to start the background sound
